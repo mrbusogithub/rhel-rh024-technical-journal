@@ -27,7 +27,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **06** | Basic File Management | ✅ **Complete** | [`docs/05-basic-file-management.md`](docs/05-basic-file-management.md) | [`labs/lab-05-file-management/`](labs/lab-05-file-management/) |
 | **07** | Editing Files with Vim | ✅ **Complete** | [`docs/06-vim-text-editing.md`](docs/06-vim-text-editing.md) | [`labs/lab-06-vim-editing/`](labs/lab-06-vim-editing/) |
 | **08** | Organizing Local Users and Groups | ✅ **Complete** | [`docs/07-users-and-groups.md`](docs/07-users-and-groups.md) | [`labs/lab-07-users-and-groups/`](labs/lab-07-users-and-groups/) |
-| **09** | File Permissions | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **09** | File Permissions | ✅ **Complete** | [`docs/08-file-permissions.md`](docs/08-file-permissions.md) | [`labs/lab-08-file-permissions/`](labs/lab-08-file-permissions/) || Coming Soon |
 | **10** | Managing Software and Updates | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **11** | Managing Networking | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **12** | Managing System Startup Services with Systemd | ⏳ **Pending** | Coming Soon | Coming Soon |
