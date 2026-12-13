@@ -1,7 +1,7 @@
 # Red Hat Enterprise Linux Technical Overview (RH024) - Learning Journal
 
 [![RHEL 10](https://img.shields.io/badge/OS-Red%20Hat%20Enterprise%20Linux%2010-red)](https://www.redhat.com)
-[![Course Status](https://img.shields.io/badge/Status-In%20Progress%20(25%25)-blue)](https://rhtapps.redhat.com/promo/course/rh024?segment=0)
+[![Course Status](https://img.shields.io/badge/Status-In%20Progress%20(67%25)-blue)](https://rhtapps.redhat.com/promo/course/rh024?segment=0)
 [![License-GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 This repository documents my practical execution of the **Red Hat Enterprise Linux Technical Overview (RH024)**. Beyond theoretical notes, it contains automated setup scripts, cross-platform environment verifications, and hands-on system administration labs targeting enterprise readiness for the Atos/Red Hat training programme.
@@ -29,7 +29,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **08** | Organizing Local Users and Groups | ✅ **Complete** | [`docs/07-users-and-groups.md`](docs/07-users-and-groups.md) | [`labs/lab-07-users-and-groups/`](labs/lab-07-users-and-groups/) |
 | **09** | File Permissions | ✅ **Complete** | [`docs/08-file-permissions.md`](docs/08-file-permissions.md) | [`labs/lab-08-file-permissions/`](labs/lab-08-file-permissions/) || Coming Soon |
 | **10** | Managing Software and Updates | ✅ **Complete** | [`docs/09-software-and-updates.md`](docs/09-software-and-updates.md) | [`labs/lab-09-software-management/`](labs/lab-09-software-management/) |
-| **11** | Managing Networking | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **11** | Managing Networking | ✅ **Complete** | [`docs/10-managing-networking.md`](docs/10-managing-networking.md) | [`labs/lab-10-networking/`](labs/lab-10-networking/) |
 | **12** | Managing System Startup Services with Systemd | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **13** | Deploying an Application Runtime | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **14** | Using Image Mode with Bootc | ⏳ **Pending** | Coming Soon | Coming Soon |
