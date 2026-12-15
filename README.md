@@ -30,7 +30,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **09** | File Permissions | ✅ **Complete** | [`docs/08-file-permissions.md`](docs/08-file-permissions.md) | [`labs/lab-08-file-permissions/`](labs/lab-08-file-permissions/) || Coming Soon |
 | **10** | Managing Software and Updates | ✅ **Complete** | [`docs/09-software-and-updates.md`](docs/09-software-and-updates.md) | [`labs/lab-09-software-management/`](labs/lab-09-software-management/) |
 | **11** | Managing Networking | ✅ **Complete** | [`docs/10-managing-networking.md`](docs/10-managing-networking.md) | [`labs/lab-10-networking/`](labs/lab-10-networking/) |
-| **12** | Managing System Startup Services with Systemd | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **12** | Managing System Startup Services with Systemd | ✅ **Complete** | [`docs/11-systemd-and-firewalld.md`](docs/11-systemd-and-firewalld.md) | [`labs/lab-11-systemd-firewalld/`](labs/lab-11-systemd-firewalld/) |
 | **13** | Deploying an Application Runtime | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **14** | Using Image Mode with Bootc | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **15** | Insights Image Builder | ⏳ **Pending** | Coming Soon | Coming Soon |
