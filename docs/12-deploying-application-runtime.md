@@ -43,3 +43,11 @@ Running an application as a `systemd` service on Red Hat Enterprise Linux 10 let
    ```bash
    curl -I http://localhost:8080
    ```
+
+## Practical Troubleshooting & Environment Notes
+
+- **`status=217/USER` (Failed at step USER):** Occurs when the `User=` directive in `myapp.service` references a Linux account that does not exist on the host. Update `User=` to match a valid system user.
+
+- **Unit file permissions & validation:** Keep unit files non-executable (`chmod 644 /etc/systemd/system/myapp.service`) and run `systemd-analyze verify /etc/systemd/system/myapp.service` after edits.
+
+- **Cross-mount / WSL testing (`/mnt/c/...`):** When testing a unit file against a project located on a mounted Windows path (`/mnt/c/...`), adding `local-fs.target` to `After=` and setting `RequiresMountsFor=/mnt/c` helps avoid timing issues before the mount is ready.
