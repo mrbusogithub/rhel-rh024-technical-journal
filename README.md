@@ -33,7 +33,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **12** | Managing System Startup Services with Systemd | ✅ **Complete** | [`docs/11-systemd-and-firewalld.md`](docs/11-systemd-and-firewalld.md) | [`labs/lab-11-systemd-firewalld/`](labs/lab-11-systemd-firewalld/) |
 | **13** | Deploying an application runtime to host a simple application | ✅ **Complete** | [`docs/12-deploying-application-runtime.md`](docs/12-deploying-application-runtime.md) | [`labs/lab-12-nodejs-systemd/`](labs/lab-12-nodejs-systemd/) |
 | **14** | Using Image Mode with Bootc | ✅ **Complete** | [`docs/13-image-mode-bootc.md`](docs/13-image-mode-bootc.md) | [`labs/lab-13-bootc-image-mode/`](labs/lab-13-bootc-image-mode/) |
-| **15** | Insights Image Builder | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **15** | Insights Image Builder | ✅ **Complete** | [`docs/14-insights-image-builder.md`](docs/14-insights-image-builder.md) | [`labs/lab-14-image-builder/`](labs/lab-14-image-builder/) |
 | **16** | Insights Vulnerability Management | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **17** | Managing Systems with the RHEL Web Console (Cockpit) | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **18** | Next Steps | ⏳ **Pending** | Coming Soon | Coming Soon |
