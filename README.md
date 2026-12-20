@@ -35,7 +35,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **14** | Using Image Mode with Bootc | ✅ **Complete** | [`docs/13-image-mode-bootc.md`](docs/13-image-mode-bootc.md) | [`labs/lab-13-bootc-image-mode/`](labs/lab-13-bootc-image-mode/) |
 | **15** | Insights Image Builder | ✅ **Complete** | [`docs/14-insights-image-builder.md`](docs/14-insights-image-builder.md) | [`labs/lab-14-image-builder/`](labs/lab-14-image-builder/) |
 | **16** | Insights Vulnerability Management | ✅ **Complete** | [`docs/15-insights-vulnerability-management.md`](docs/15-insights-vulnerability-management.md) | [`labs/lab-15-insights-vulnerability/`](labs/lab-15-insights-vulnerability/) |
-| **17** | Managing Systems with the RHEL Web Console (Cockpit) | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **17** | Managing Systems with the RHEL Web Console (Cockpit) | ✅ **Complete** | [`docs/16-rhel-web-console-cockpit.md`](docs/16-rhel-web-console-cockpit.md) | [`labs/lab-16-cockpit-web-console/`](labs/lab-16-cockpit-web-console/) |
 | **18** | Next Steps | ⏳ **Pending** | Coming Soon | Coming Soon |
 
 ---
