@@ -1,7 +1,7 @@
 # Red Hat Enterprise Linux Technical Overview (RH024) - Learning Journal
 
 [![RHEL 10](https://img.shields.io/badge/OS-Red%20Hat%20Enterprise%20Linux%2010-red)](https://www.redhat.com)
-[![Course Status](https://img.shields.io/badge/Status-In%20Progress%20(67%25)-blue)](https://rhtapps.redhat.com/promo/course/rh024?segment=0)
+[![Course Status](https://img.shields.io/badge/Status-In%20Progress%20(90%25)-blue)](https://rhtapps.redhat.com/promo/course/rh024?segment=0)
 [![License-GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 This repository documents my practical execution of the **Red Hat Enterprise Linux Technical Overview (RH024)**. Beyond theoretical notes, it contains automated setup scripts, cross-platform environment verifications, and hands-on system administration labs targeting enterprise readiness for the Atos/Red Hat training programme.
@@ -34,7 +34,7 @@ This repository documents my practical execution of the **Red Hat Enterprise Lin
 | **13** | Deploying an application runtime to host a simple application | ✅ **Complete** | [`docs/12-deploying-application-runtime.md`](docs/12-deploying-application-runtime.md) | [`labs/lab-12-nodejs-systemd/`](labs/lab-12-nodejs-systemd/) |
 | **14** | Using Image Mode with Bootc | ✅ **Complete** | [`docs/13-image-mode-bootc.md`](docs/13-image-mode-bootc.md) | [`labs/lab-13-bootc-image-mode/`](labs/lab-13-bootc-image-mode/) |
 | **15** | Insights Image Builder | ✅ **Complete** | [`docs/14-insights-image-builder.md`](docs/14-insights-image-builder.md) | [`labs/lab-14-image-builder/`](labs/lab-14-image-builder/) |
-| **16** | Insights Vulnerability Management | ⏳ **Pending** | Coming Soon | Coming Soon |
+| **16** | Insights Vulnerability Management | ✅ **Complete** | [`docs/15-insights-vulnerability-management.md`](docs/15-insights-vulnerability-management.md) | [`labs/lab-15-insights-vulnerability/`](labs/lab-15-insights-vulnerability/) |
 | **17** | Managing Systems with the RHEL Web Console (Cockpit) | ⏳ **Pending** | Coming Soon | Coming Soon |
 | **18** | Next Steps | ⏳ **Pending** | Coming Soon | Coming Soon |
 
